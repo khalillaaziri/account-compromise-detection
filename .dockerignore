@@ -1,0 +1,7 @@
+data/
+notebooks/
+tests/
+__pycache__/
+*.pyc
+.git/
+.DS_Store
