@@ -1,0 +1,25 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environnements virtuels & Conda
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Données brutes et volumineuses (ne pas pousser le dataset complet)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Système & éditeurs
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+
+# Fichiers temporaires / sorties locales volumineuses
+*.log
